@@ -1,0 +1,62 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1100' height='680' viewBox='0 0 1100 680'>
+<defs>
+  <style>
+    .title{font: 700 22px Inter,Arial,sans-serif; fill:#111827;}
+    .subtitle{font: 500 14px Inter,Arial,sans-serif; fill:#374151;}
+    .axis{stroke:#9CA3AF; stroke-width:1;}
+    .grid{stroke:#E5E7EB; stroke-width:1;}
+    .label{font: 600 12px Inter,Arial,sans-serif; fill:#111827;}
+    .tick{font: 12px Inter,Arial,sans-serif; fill:#374151;}
+    .xlabel{font: 600 12px Inter,Arial,sans-serif; fill:#111827;}
+    .ylabel{font: 600 12px Inter,Arial,sans-serif; fill:#111827;}
+  </style>
+</defs>
+<text x='110' y='34' class='title'>Class-wise Total Donation</text>
+<text x='110' y='58' class='subtitle'>Top: Class 9 – $260.00</text>
+<line x1='110' y1='560.00' x2='1070' y2='560.00' class='grid' />
+<text x='100' y='564.00' class='tick' text-anchor='end'>$0.00</text>
+<line x1='110' y1='464.00' x2='1070' y2='464.00' class='grid' />
+<text x='100' y='468.00' class='tick' text-anchor='end'>$52.00</text>
+<line x1='110' y1='368.00' x2='1070' y2='368.00' class='grid' />
+<text x='100' y='372.00' class='tick' text-anchor='end'>$104.00</text>
+<line x1='110' y1='272.00' x2='1070' y2='272.00' class='grid' />
+<text x='100' y='276.00' class='tick' text-anchor='end'>$156.00</text>
+<line x1='110' y1='176.00' x2='1070' y2='176.00' class='grid' />
+<text x='100' y='180.00' class='tick' text-anchor='end'>$208.00</text>
+<line x1='110' y1='80.00' x2='1070' y2='80.00' class='grid' />
+<text x='100' y='84.00' class='tick' text-anchor='end'>$260.00</text>
+<line x1='110' y1='560' x2='1070' y2='560' class='axis' />
+<line x1='110' y1='560' x2='110' y2='80' class='axis' />
+<rect x='110.00' y='80.00' width='87' height='480.00' fill='#FF6B6B' stroke='#1F2937' />
+<text x='153.50' y='74.00' class='label' text-anchor='middle'>$260.00</text>
+<g transform='translate(153.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 9</text></g>
+<rect x='207.00' y='111.38' width='87' height='448.62' fill='#4D96FF' stroke='#1F2937' />
+<text x='250.50' y='105.38' class='label' text-anchor='middle'>$243.00</text>
+<g transform='translate(250.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 6</text></g>
+<rect x='304.00' y='159.38' width='87' height='400.62' fill='#4D96FF' stroke='#1F2937' />
+<text x='347.50' y='153.38' class='label' text-anchor='middle'>$217.00</text>
+<g transform='translate(347.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 8</text></g>
+<rect x='401.00' y='172.31' width='87' height='387.69' fill='#4D96FF' stroke='#1F2937' />
+<text x='444.50' y='166.31' class='label' text-anchor='middle'>$210.00</text>
+<g transform='translate(444.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 2</text></g>
+<rect x='498.00' y='183.38' width='87' height='376.62' fill='#4D96FF' stroke='#1F2937' />
+<text x='541.50' y='177.38' class='label' text-anchor='middle'>$204.00</text>
+<g transform='translate(541.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 10</text></g>
+<rect x='595.00' y='190.77' width='87' height='369.23' fill='#4D96FF' stroke='#1F2937' />
+<text x='638.50' y='184.77' class='label' text-anchor='middle'>$200.00</text>
+<g transform='translate(638.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 4</text></g>
+<rect x='692.00' y='212.00' width='87' height='348.00' fill='#4D96FF' stroke='#1F2937' />
+<text x='735.50' y='206.00' class='label' text-anchor='middle'>$188.50</text>
+<g transform='translate(735.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 7</text></g>
+<rect x='789.00' y='227.69' width='87' height='332.31' fill='#4D96FF' stroke='#1F2937' />
+<text x='832.50' y='221.69' class='label' text-anchor='middle'>$180.00</text>
+<g transform='translate(832.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 3</text></g>
+<rect x='886.00' y='264.62' width='87' height='295.38' fill='#4D96FF' stroke='#1F2937' />
+<text x='929.50' y='258.62' class='label' text-anchor='middle'>$160.00</text>
+<g transform='translate(929.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 1</text></g>
+<rect x='983.00' y='269.23' width='87' height='290.77' fill='#4D96FF' stroke='#1F2937' />
+<text x='1026.50' y='263.23' class='label' text-anchor='middle'>$157.50</text>
+<g transform='translate(1026.50,636.00) rotate(-30)'><text class='tick' text-anchor='end'>Class 5</text></g>
+<text x='590.00' y='662' class='xlabel' text-anchor='middle'>Class</text>
+<g transform='translate(40,320.0) rotate(-90)'><text class='ylabel' text-anchor='middle'>Total Donation ($)</text></g>
+</svg>
